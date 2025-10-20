@@ -33,16 +33,10 @@ public class Main {
                     System.out.print(" *");
                 } else if (i >= len/2) {
                     if ( j == len - 1 || j == len + 1 || (i == len/2 && j == len) ){
-//                        if (j == len ){System.out.print(" *");break;}
                         System.out.print(" *");
                     } else {
                         System.out.print("  ");
                     }
-
-//                    } else if (i == len/2){
-//                    if (j == len) {
-//                        System.out.print(" * ");
-//                    }
                 }
                 else {
                     System.out.print("  ");
